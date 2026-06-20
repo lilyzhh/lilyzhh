@@ -1,4 +1,4 @@
-## Hi there 👋
+Hi! I'm Lily, I started coding in 2023 at school but I've always been interested in computer science (it's cool sue me). 
 
 <!--
 **lilyzhh/lilyzhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
