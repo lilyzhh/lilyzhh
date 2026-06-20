@@ -1,8 +1,10 @@
-Hi! I'm Lily, I started coding in 2023 at school but I've always been interested in computer science (it's cool sue me). 
-5/5 AP Computer Science (2025) 😎
+Hi! I'm Lily :D 
+=================
+<p>I started coding in 2023 at school but I've always been interested in computer science (it's cool sue me).<br>
+5/5 AP Computer Science (2025) 😎</p>
 
-I'm pretty experienced in Java, and I'm familar with Python, Javascript, HTML, CSS, and PHP. 
-I'm also experienced in digital art, graphic design, photo editing, and video editing. I'm familar with 3D modelling and 3D animation. 
+<p>I'm pretty experienced in Java, and I'm familar with Python, Javascript, HTML, CSS, and PHP.<br>
+I'm also experienced in digital art, graphic design, photo editing, and video editing. I'm familar with 3D modelling and 3D animation.</p> 
 
 <!--
 **lilyzhh/lilyzhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
